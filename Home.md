@@ -8,3 +8,34 @@ Students are encouraged to utilize the components of IBM Cloud Private Data (ICP
 ### Expected outcomes
 1.UMKC  students  are  expected  to  monetize  AI  by  making  the  capabilities  of  Machine Learning models marketable as an end-to-end service so the end usercan make use of it.   
 2.In addition to that,Students are also expected to publish the findings in the form of article on an online publishing platform like IBM Developers Works, Medium or Blogger.   
+
+### Goals for the project
+* Understand IBM cloud
+* Learn and use machine learning algorithm for classification
+* Code together and exchange ideas and experiencses
+
+### Data set
+We used a data set which contains five hundred samples of malignant and benign tumour cells
+
+### hackathon tasks
+* Interacting with Python libraries through API
+* Plotting
+* Data loading and Visualization
+* Correlations ( two types of regression : Linear, Logistic)
+* Data encoding
+* Data Preparation
+
+### Technologies used
+Python
+Jupyter notebook
+
+### Team members
+Pujitha
+Pradeepika Kolluru
+Sravan Kumar Pagadala
+Thoshita Movva
+
+### Video link
+### PPT link
+
+ 
