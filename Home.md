@@ -26,13 +26,13 @@ We used a data set which contains five hundred samples of malignant and benign t
 * Data Preparation
 
 ### Technologies used
-Python
-Jupyter notebook
+Python   
+Jupyter notebook   
 
 ### Team members
-Pujitha
-Pradeepika Kolluru
-Sravan Kumar Pagadala
+Pujitha   
+Pradeepika Kolluru   
+Sravan Kumar Pagadala   
 Thoshita Movva
 
 ### Screenshots
