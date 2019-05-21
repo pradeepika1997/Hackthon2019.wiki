@@ -47,5 +47,5 @@ Thoshita Movva
 ### Video link
 https://github.com/pradeepika1997/Hackthon2019/blob/master/Hackathon%20Video.mp4
 ### PPT link
-
+https://github.com/pradeepika1997/Hackthon2019/blob/master/Monetize%20AI.pptx
  
